@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Cosmos</title>
+    <link rel="stylesheet" href="../dist/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="py-7 shadow-md bg-black">
+      <div class="container">
+        <!-- wrapper -->
+        <div class="flex justify-between items-center">
+          <!-- logo -->
+          <div class="flex space-between items-center gap-2">
+            <a href="./home.html"
+              ><img class="size-fit" src="../IMG/LOGO.png" alt="logo" />
+            </a>
+          </div>
+          <!-- nav -->
+          <nav class="headerNav">
+            <ul class="text-white">
+              <li><a href="./home.html">Home</a></li>
+              <li><a href="./mission.html">Mission</a></li>
+              <li><a href="./spacecraft.html">Spacecraft</a></li>
+              <li><a href="./gallery.html">Gallery</a></li>
+              <li><a href="./contact">Contact</a></li>
+            </ul>
+          </nav>
+          <!-- toggle menu -->
+          <div class="toggleMenu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <!-- transparent -->
+          <div class="transparent"></div>
+        </div>
+      </div>
+    </header>
+
+    <section
+      class="bg-[url('../img/1.jpg')] bg-center bg-cover stars-bg h-screen"
+    >
+      <div class="absolute inset-0 bg-deep-space/60"></div>
+      <div class="container">
+        <p>Home → Missions → Perseverance Rover</p>
+        <span
+          class="mission-badge mission-badge--active absolute left-4 top-4 px-4 py-1"
+          >Active</span
+        >
+      </div>
+    </section>
+
+    <section class="bg-deep-space">
+      <div class="container">
+        <div class="grid grid-cols-1 md:grid-cols-[1.5fr_1fr] gap-10">
+          <div>
+            <div class="py-7 text-text-secondary text-1xl">
+              <p class="py-3">
+                The Mars 2020 Perseverance rover mission is part of NASA's Mars
+                Exploration Program, a long-term effort of robotic exploration
+                of the Red Planet. The mission addresses high-priority science
+                goals for Mars exploration, including key questions about the
+                potential for life on Mars.
+              </p>
+              <p>
+                Perseverance is designed to better understand the geology of
+                Mars and seek signs of ancient life. The mission will collect
+                and store a set of rock and soil samples that could be returned
+                to Earth in the future. It will also test new technology to
+                benefit future robotic and human exploration of Mars.
+              </p>
+            </div>
+            <div>
+              <h1
+                class="text-text-white border-b-2 border-starlight inline-block pb-2"
+              >
+                Mission Objectives
+              </h1>
+
+              <ul class="text-text-secondary list-disc ml-5 p-2">
+                <li class="p-4">Explore geologically diverse landing site</li>
+                <li class="p-4">Assess ancient habitability</li>
+                <li class="p-4">
+                  Seek signs of ancient life, particularly in special rocks
+                  known to preserve signs of life over time
+                </li>
+                <li class="p-4">
+                  Gather rock and soil samples that could be returned to Earth
+                  by a future NASA mission
+                </li>
+                <li class="p-4">
+                  Demonstrate technology for future robotic and human
+                  exploration
+                </li>
+              </ul>
+            </div>
+            <div class="w-fit">
+              <h1
+                class="text-text-white border-b-2 border-starlight inline-block pb-2"
+              >
+                Key Achievements
+              </h1>
+
+              <p class="text-text-secondary pt-5">
+                Since landing in Jezero Crater on February 18, 2021,
+                Perseverance has traveled over 15 kilometers and collected 23
+                rock and soil samples. The rover successfully completed the
+                first powered flight on another planet by deploying the
+                Ingenuity helicopter, which exceeded expectations by completing
+                72 flights over nearly three years.
+              </p>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-2 pt-5">
+                <img class="w-full h-70" src="../img/1.jpg" alt="1" />
+                <img class="w-full h-70" src="../img/2.jpg" alt="2" />
+                <img class="w-full h-70" src="../img/4.jpg" alt="3" />
+                <img class="w-full h-70" src="../img/3.jpg" alt="4" />
+              </div>
+
+              <div class="py-5">
+                <h1
+                  class="text-text-white border-b-2 border-starlight inline-block pb-2"
+                >
+                  Technical Specifications
+                </h1>
+                <div
+                  class="border border-transparent bg-text-secondary/10 rounded-2xl"
+                >
+                  <div class="grid grid-cols-1 gap-10">
+                    <div class="flex border-b border-gray-300 w-full p-2">
+                      <div class="w-1/2 text-text-secondary font-bold">
+                        Launch Vehicle
+                      </div>
+                      <div class="w-2/3 text-text-white font-bold">
+                        Atlast V 541
+                      </div>
+                    </div>
+                    <div class="flex border-b border-gray-300 w-full p-2">
+                      <div class="w-1/2 text-text-secondary font-bold">
+                        Launch Site
+                      </div>
+                      <div class="w-2/3 text-text-white font-bold">
+                        Cape Canaveral Air Force Station, Florida
+                      </div>
+                    </div>
+                    <div class="flex border-b border-gray-300 w-full p-2">
+                      <div class="w-1/2 text-text-secondary font-bold">
+                        Landing Site
+                      </div>
+                      <div class="w-2/3 text-text-white font-bold">
+                        Jezero Crater, Mars
+                      </div>
+                    </div>
+                    <div class="flex border-b border-gray-300 w-full p-2">
+                      <div class="w-1/2 text-text-secondary font-bold">
+                        Mission Duration
+                      </div>
+                      <div class="w-2/3 text-text-white font-bold">
+                        At least 1 Mars year (about 687 Earth days)
+                      </div>
+                    </div>
+                    <div class="flex border-b border-gray-300 w-full p-2">
+                      <div class="w-1/2 text-text-secondary font-bold">
+                        Mass
+                      </div>
+                      <div class="w-2/3 text-text-white font-bold">
+                        1,025 kg (2,260 lbs)
+                      </div>
+                    </div>
+                    <div class="flex p-2">
+                      <div class="w-1/2 text-text-secondary font-bold">
+                        Power Source
+                      </div>
+                      <div class="w-2/3 text-text-white font-bold">
+                        Multi-Mission Radioisotope Thermoelectric Generator
+                        (MMRTG)
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="border-l-2 border-starlight">
+                  <p class="ml-5 pb-7 text-text-secondary">
+                    "This landing is one of those pivotal moments for NASA, the
+                    United States, and space exploration globally - when we know
+                    we are on the cusp of discovery and sharpening our pencils,
+                    so to speak, to rewrite the textbooks."
+                  </p>
+                  <p class="ml-5 text-text-white">
+                    - Steve Jurczyk, former NASA Acting Administrator
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div>
+              <h1
+                class="text-text-white border-b-2 border-starlight inline-block pb-2"
+              >
+                Current Status
+              </h1>
+              <p class="text-text-secondary pt-5">
+                As of March 2024, Perseverance continues its exploration of
+                Jezero Crater, having completed its primary mission and now in
+                extended operations. The rover is currently climbing the crater
+                rim, analyzing rock formations that predate the crater itself,
+                providing insights into Mars' early history.
+              </p>
+
+              <div class="w-full h-0.5 bg-gray-200 my-8"></div>
+              <div class="text-text-secondary flex flex-wrap">
+                <span
+                  class="border-2 rounded-2xl px-4 p-3 m-1 bg-text-secondary/10"
+                  >Mars</span
+                >
+                <span
+                  class="border-2 rounded-2xl px-4 p-3 m-1 bg-text-secondary/10"
+                  >Rover</span
+                >
+                <span
+                  class="border-2 rounded-2xl px-4 p-3 m-1 bg-text-secondary/10"
+                  >NASA</span
+                >
+                <span
+                  class="border-2 rounded-2xl px-4 p-3 m-1 bg-text-secondary/10"
+                  >Astrobiology</span
+                >
+                <span
+                  class="border-2 rounded-2xl px-4 p-3 m-1 bg-text-secondary/10"
+                  >Sample Return
+                </span>
+                <span
+                  class="border-2 rounded-2xl px-4 p-3 m-1 bg-text-secondary/10"
+                  >Ingenuity</span
+                >
+              </div>
+            </div>
+          </div>
+          <!--right-->
+          <div>
+            <div class="mt-10 rounded-2xl p-5 bg-cosmic-blue">
+              <h3 class="text-text-white">📊 Mission Data</h3>
+              <div class="grid grid-cols-1 gap-5">
+                <div class="flex border-b border-gray-300 w-full py-5">
+                  <div class="w-1/2 text-text-secondary font-bold">
+                    Distance Traveled
+                  </div>
+                  <div class="w-1/2 text-text-white font-bold text-right">
+                    28.5 km
+                  </div>
+                </div>
+                <div class="w-full h-2 bg-gray-800 rounded-full">
+                  <div
+                    class="h-2 w-[65%] rounded-full bg-linear-to-r from-pink-500 to-blue-500"
+                  ></div>
+                </div>
+                <div class="flex border-b border-gray-100 w-full py-5">
+                  <div class="w-1/2 text-text-secondary font-bold">
+                    Samples Collected
+                  </div>
+                  <div class="w-1/2 text-text-white font-bold text-right">
+                    23/30
+                  </div>
+                </div>
+                <div class="w-full h-2 bg-gray-800 rounded-full">
+                  <div
+                    class="h-2 w-[65%] rounded-full bg-linear-to-r from-pink-500 to-blue-500"
+                  ></div>
+                </div>
+                <div class="flex border-b border-gray-300 w-full py-5">
+                  <div class="w-1/2 text-text-secondary font-bold">
+                    Sol (Mars Day)
+                  </div>
+                  <div class="w-1/2 text-text-white font-bold text-right">
+                    1,089
+                  </div>
+                </div>
+                <div class="flex border-b border-gray-300 w-full py-5">
+                  <div class="w-1/2 text-text-secondary font-bold">
+                    Temperature
+                  </div>
+                  <div class="w-1/2 text-text-white font-bold text-right">
+                    -63C
+                  </div>
+                </div>
+                <div class="flex py-5">
+                  <div class="w-1/2 text-text-secondary font-bold">
+                    Wind Speed
+                  </div>
+                  <div class="w-1/2 text-text-white font-bold text-right">
+                    22 km/h
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-10 rounded-2xl p-5 bg-cosmic-blue">
+              <h3 class="text-text-white">🔗 Quick Links</h3>
+              <ul class="text-text-secondary">
+                <li class="p-4">📡 Live Mission Control</li>
+                <li class="p-4">📷 Raw Image Gallery</li>
+                <li class="p-4">📍 Interactive Map</li>
+                <li class="p-4">📺 Mission Videos</li>
+                <li class="p-4">📚 Scientific Papers</li>
+              </ul>
+            </div>
+            <div class="mt-10 rounded-2xl p-5 bg-cosmic-blue">
+              <h3 class="text-text-white py-3">Share Mission</h3>
+              <div class="flex gap-4">
+                <a
+                  href="#"
+                  class="w-10 h-10 flex items-center justify-center rounded-full bg- [#161618] border border-gray-800 text-gray-400 hover:bg-gray-800 transition-all"
+                >
+                  <i class="fa-brands fa-x-twitter text-sm"></i>
+                </a>
+                <a
+                  href="#"
+                  class="w-10 h-10 flex items-center justify-center rounded-full bg-[#161618] border border-gray-800 text-gray-400 hover:bg-gray-800 transition-all"
+                >
+                  <i class="fa-brands fa-linkedin-in text-xs"></i>
+                </a>
+                <a
+                  href="#"
+                  class="w-10 h-10 flex items-center justify-center rounded-full bg-[#161618] border border-gray-800 text-gray-400 hover:bg-gray-800 transition-all"
+                >
+                  <i class="fa-solid fa-camera-retro text-xs"></i>
+                </a>
+                <a
+                  href="#"
+                  class="w-10 h-10 flex items-center justify-center rounded-full bg-[#161618] border border-gray-800 hover:bg-gray-800 transition-all"
+                >
+                  <i class="fa-solid fa-play text-blue-500 text-xs"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!--end of the div-->
+    </section>
+    <section class="py-7 bg-[#0f0f14]">
+      <div class="container">
+        <div class="">
+          <div class="text-center">
+            <h1 class="text-text-white">Related Missions</h1>
+            <p class="text-text-secondary">
+              Explore other active missions in our solar system
+            </p>
+          </div>
+          <div class="py-7 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="relative rounded-2xl bg-nebula-purple border-2 z-1">
+              <img
+                class="rounded-t-2xl w-full h-70 object-cover"
+                src="../img/3.jpg"
+                alt=""
+              />
+
+              <div class="p-6 w-90">
+                <h4 class="text-white">International Space Station</h4>
+
+                <p class="text-text-secondary py-3">
+                  Continuous human presence in low Earth orbit for over 23
+                  years.
+                </p>
+              </div>
+            </div>
+            <div class="relative rounded-2xl bg-nebula-purple border-2 z-1">
+              <img
+                class="rounded-t-2xl w-full h-70 object-cover"
+                src="../img/5.jpg"
+                alt=""
+              />
+
+              <div class="p-6 w-90">
+                <h4 class="text-white">James Webb Telescope</h4>
+
+                <p class="text-text-secondary py-3">
+                  Observing the universe in infrared to see the first galaxies.
+                </p>
+              </div>
+            </div>
+            <div class="relative rounded-2xl bg-nebula-purple border-2 z-1">
+              <img
+                class="rounded-t-2xl w-full h-70 object-cover"
+                src="../img/3.jpg"
+                alt=""
+              />
+
+              <div class="p-6 w-90">
+                <h4 class="text-white">Artemis Program</h4>
+
+                <p class="text-text-secondary py-3">
+                  Returning humans to the Moon and establishing sustainable
+                  presence.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="py-7 bg-deep-space border-white/10 border-t">
+      <div class="container max-w-7xl">
+        <div class="gap-20 text-center lg:flex justify-between">
+          <h1 class="py-3 text-white font-bold">🚀 COSMOS</h1>
+
+          <ul
+            class="flex flex-wrap justify-center gap-8 text-gray-400 md:items-center"
+          >
+            <li>Home</li>
+            <li>Missions</li>
+            <li>Spacecraft</li>
+            <li>Gallery</li>
+          </ul>
+
+          <ul class="py-3 flex flex-wrap justify-center gap-8 items-center">
+            <li class="w-7 h-7 rounded-full bg-white/10">
+              <i class="fa-brands fa-x-twitter"></i>
+            </li>
+            <li class="w-7 h-7 rounded-full bg-white/10">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </li>
+            <li class="w-7 h-7 rounded-full bg-white/10">
+              <i class="fa-regular fa-camera"></i>
+            </li>
+            <li class="w-7 h-7 rounded-full bg-white/10">
+              <i class="fa-solid fa-square-caret-right"></i>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="container border-t border-white/10 w-100 lg:container">
+        <div class="text-center mx-auto">
+          <p class="pt-7 text-sm text-text-secondary">
+            © 2026 Cosmos Space Exploration. All rights reserved.
+          </p>
+          <p class="text-sm text-text-secondary">Designed by Vince</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
