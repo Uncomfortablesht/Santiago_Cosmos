@@ -12,21 +12,20 @@
   --text-secondary: #a0a0a0;
   --glow: rgba(233, 69, 96, 0.3);
 }
- .mission-badge {
-    @apply rounded-full text-[11px] font-semibold uppercase tracking-wide;
-  }
+.mission-badge {
+  @apply rounded-full text-[11px] font-semibold uppercase tracking-wide;
+}
 
-  .mission-badge--active {
-    @apply bg-[#113d2b] text-[#61ffad];
-  }
+.mission-badge--active {
+  @apply bg-[#113d2b] text-[#61ffad];
+}
 
-  .mission-badge--upcoming {
-    @apply bg-[#401422] text-[#ff6a93];
-  }
+.mission-badge--upcoming {
+  @apply bg-[#401422] text-[#ff6a93];
+}
 
 .stars-bg {
   position: relative; /* important so ::before stays inside this section */
- 
 }
 
 .stars-bg::before {
@@ -167,13 +166,13 @@
     @apply bg-white dark:bg-gray-900 px-10 md:px-110;
   }
   .headerNav ul {
-    @apply flex flex-col gap-5 fixed w-full top-26 text-left items-start overflow-hidden right-0 h-0 opacity-0 duration-300 
+    @apply flex flex-col gap-5 fixed w-full text-left items-start duration-300 opacity-0
     /* tablet - desktop */
     md:opacity-100 md:flex-row md:items-center md:top-auto
     md:h-auto md:static md:shadow-none;
   }
   .headerNav ul.open {
-    @apply h-fit opacity-100 bg-white dark:bg-gray-900 shadow-md w-full top-38 px-4 pb-3 duration-300 
+    @apply h-fit flex bg-deep-space dark:bg-gray-900 shadow-md w-full top-16 px-4 pb-3 duration-300 opacity-100 z-10;
     /* tablet - desktop */
     md:shadow-none md:px-0 md:pb-0;
   }

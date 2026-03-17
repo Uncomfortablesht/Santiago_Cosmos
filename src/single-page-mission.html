@@ -12,23 +12,26 @@
   </head>
   <body>
     <header class="py-7 shadow-md bg-black">
-      <div class="container">
+      <div class="">
         <!-- wrapper -->
         <div class="flex justify-between items-center">
           <!-- logo -->
-          <div class="flex space-between items-center gap-2">
-            <a href="./home.html"
-              ><img class="size-fit" src="../IMG/LOGO.png" alt="logo" />
-            </a>
+          <div class="flex items-center gap-2">
+            <div
+              class="flex items-center justify-center w-10 h-10 rounded-full bg-linear-to-br from-starlight via-nebula-purple to-cosmic-blue shadow-lg"
+            >
+              <span class="text-xl">🚀</span>
+            </div>
+            <span class="text-2xl font-bold uppercase text-white">COSMOS</span>
           </div>
           <!-- nav -->
           <nav class="headerNav">
             <ul class="text-white">
-              <li><a href="./home.html">Home</a></li>
-              <li><a href="./mission.html">Mission</a></li>
-              <li><a href="./spacecraft.html">Spacecraft</a></li>
-              <li><a href="./gallery.html">Gallery</a></li>
-              <li><a href="./contact">Contact</a></li>
+              <li><a href="home.html">Home</a></li>
+              <li><a href="mission.html">Mission</a></li>
+              <li><a href="spacecraft.html">Spacecraft</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="contact.html">Contact</a></li>
             </ul>
           </nav>
           <!-- toggle menu -->
@@ -45,22 +48,41 @@
     </header>
 
     <section
-      class="bg-[url('../img/1.jpg')] bg-center bg-cover stars-bg h-screen"
+      class="relative pt-40 h-180 size-b-10 bg-[url('../img/1.jpg')] bg-cover bg-position-[center_-100px] lg:bg-position-[center_-200px]"
     >
-      <div class="absolute inset-0 bg-deep-space/60"></div>
-      <div class="container">
-        <p>Home → Missions → Perseverance Rover</p>
-        <span
-          class="mission-badge mission-badge--active absolute left-4 top-4 px-4 py-1"
-          >Active</span
-        >
+      <div class="absolute inset-0 bg-black/60"></div>
+      <div class="relative z-10 bottom-30 px-6 text-white md:p-50 max-w-4xl">
+        <p class="text-text-secondary mb-6">
+          Home → Missions → Perseverance Rover
+        </p>
+        <div class="flex gap-5">
+          <span
+            class="inline-block bg-green-500/20 text-green-400 border border-green-500/40 rounded-full px-4 py-1 text-sm font-semibold mb-6"
+          >
+            ● ACTIVE MISSION
+          </span>
+
+          <p class="text-text-secondary mb-4">📅 Launched: July 30, 2020</p>
+        </div>
+
+        <h1 class=" md:text-6xl font-bold mb-6">Perseverance Rover</h1>
+
+        <p class="text-text-secondary text-lg leading-relaxed">
+          Exploring Mars' Jezero Crater to seek signs of ancient life and
+          collect samples for future return to Earth. The most sophisticated
+          rover ever sent to the Red Planet.
+        </p>
       </div>
     </section>
 
-    <section class="bg-deep-space">
-      <div class="container">
+    <section class="absolute py-7 bg-cosmic-blue stars-bg">
+      <div
+        class="md:hidden absolute top-[4%] left-0 w-full bottom-0 bg-deep-space z-1"
+      ></div>
+
+      <div class="relative container lg:max-w-6xl z-10">
         <div class="grid grid-cols-1 md:grid-cols-[1.5fr_1fr] gap-10">
-          <div>
+          <div class="">
             <div class="py-7 text-text-secondary text-1xl">
               <p class="py-3">
                 The Mars 2020 Perseverance rover mission is part of NASA's Mars
@@ -77,6 +99,7 @@
                 benefit future robotic and human exploration of Mars.
               </p>
             </div>
+
             <div>
               <h1
                 class="text-text-white border-b-2 border-starlight inline-block pb-2"
@@ -241,8 +264,10 @@
             </div>
           </div>
           <!--right-->
-          <div>
-            <div class="mt-10 rounded-2xl p-5 bg-cosmic-blue">
+          <div class="z-1">
+            <div
+              class="mt-10 border rounded-2xl p-5 border-transparent bg-nebula-purple"
+            >
               <h3 class="text-text-white">📊 Mission Data</h3>
               <div class="grid grid-cols-1 gap-5">
                 <div class="flex border-b border-gray-300 w-full py-5">
@@ -297,7 +322,9 @@
                 </div>
               </div>
             </div>
-            <div class="mt-10 rounded-2xl p-5 bg-cosmic-blue">
+            <div
+              class=" mt-10 border rounded-2xl p-5 border-transparent bg-nebula-purple"
+            >
               <h3 class="text-text-white">🔗 Quick Links</h3>
               <ul class="text-text-secondary">
                 <li class="p-4">📡 Live Mission Control</li>
@@ -307,7 +334,9 @@
                 <li class="p-4">📚 Scientific Papers</li>
               </ul>
             </div>
-            <div class="mt-10 rounded-2xl p-5 bg-cosmic-blue">
+            <div
+              class=" mt-10 border rounded-2xl p-5 border-transparent bg-nebula-purple"
+            >
               <h3 class="text-text-white py-3">Share Mission</h3>
               <div class="flex gap-4">
                 <a
@@ -339,6 +368,7 @@
           </div>
         </div>
       </div>
+      <!-- <div class=" md:hidden absolute h-1000 bg-deep-space z-1"></div> -->
       <!--end of the div-->
     </section>
     <section class="py-7 bg-[#0f0f14]">
@@ -442,5 +472,6 @@
         </div>
       </div>
     </footer>
+    <script src="../js/toggle-menu.js"></script>
   </body>
 </html>

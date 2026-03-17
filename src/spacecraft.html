@@ -12,23 +12,26 @@
   </head>
   <body>
     <header class="py-7 shadow-md bg-black">
-      <div class="container">
+      <div class="">
         <!-- wrapper -->
         <div class="flex justify-between items-center">
           <!-- logo -->
-          <div class="flex space-between items-center gap-2">
-            <a href="./home.html"
-              ><img class="size-fit" src="../IMG/LOGO.png" alt="logo" />
-            </a>
+          <div class="flex items-center gap-2">
+            <div
+              class="flex items-center justify-center w-10 h-10 rounded-full bg-linear-to-br from-starlight via-nebula-purple to-cosmic-blue shadow-lg"
+            >
+              <span class="text-xl">🚀</span>
+            </div>
+            <span class="text-2xl font-bold uppercase text-white">COSMOS</span>
           </div>
           <!-- nav -->
           <nav class="headerNav">
             <ul class="text-white">
-              <li><a href="./home.html">Home</a></li>
-              <li><a href="./mission.html">Mission</a></li>
-              <li><a href="./spacecraft.html">Spacecraft</a></li>
-              <li><a href="./gallery.html">Gallery</a></li>
-              <li><a href="./contact">Contact</a></li>
+              <li><a href="home.html">Home</a></li>
+              <li><a href="mission.html">Mission</a></li>
+              <li><a href="spacecraft.html">Spacecraft</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="contact.html">Contact</a></li>
             </ul>
           </nav>
           <!-- toggle menu -->
@@ -45,7 +48,7 @@
     </header>
 
     <section class="py-7 bg-nebula-purple stars-bg">
-      <div class="container">
+      <div class="container lg:max-w-6xl">
         <div class="text-center">
           <h1 class="text-text-white">Our Fleet</h1>
           <p class="text-text-secondary">
@@ -54,7 +57,7 @@
           </p>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-7">
-          <div class="flex items-center justify-center">
+          <div class="z-1 flex items-center justify-center">
             <div
               class="group relative flex h-40 w-40 items-center justify-center rounded-4xl bg-linear-to-br from-slate-200 to-slate-400 p-0.5 shadow-2xl"
             >
@@ -158,17 +161,73 @@
 
           <!-- BOX -->
           <div
-            class="right flex items-center justify-center order-1 md:order-2"
+            class="z-1 right flex items-center justify-center order-1 md:order-2"
           >
-            <div
-              class="group relative flex h-40 w-40 items-center justify-center rounded-4xl bg-linear-to-br from-slate-200 to-slate-400 p-0.5 shadow-2xl"
-            >
+            <div class="flex items-center justify-center rounded-4xl bg-black">
               <div
-                class="flex h-full w-full items-center justify-center rounded-[1.9rem] bg-linear-to-br from-[#cbd5e1] to-[#94a3b8] shadow-inner"
+                class="relative h-40 w-40 rounded-[28px] bg-linear-to-br from-yellow-400 to-orange-500 shadow-2xl"
               >
-                <div class="h-20 w-20 rounded-lg bg-[#334155] shadow-lg"></div>
+                <div class="absolute inset-0 flex items-center justify-center">
+                  <div class="h-24 w-24 rounded-full bg-yellow-300/60"></div>
+                </div>
               </div>
             </div>
+          </div>
+        </div>
+        <!--3rdwrapper-->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-7">
+          <div class="z-1 flex items-center justify-center">
+            <div
+              class="group relative flex h-40 w-40 items-center justify-center rounded-4xl bg-linear-to-br from-[#5ca1fa]-200 to-[#2867ed]-400 p-0.5 shadow-2xl"
+            >
+              <div
+                class="flex h-full w-full items-center justify-center rounded-[1.9rem] bg-linear-to-br from-[#5ca1fa] to-[#2867ed] shadow-inner"
+              >
+                <div class="h-10 w-30 rounded bg-[#81b0f7] shadow-lg"></div>
+              </div>
+            </div>
+          </div>
+          <div class="right text-left text-text-white mt-10">
+            <h1 class="">Starship</h1>
+            <p>
+              Fully reusable super-heavy launch vehicle designed for Mars
+              colonization. The largest rocket ever built with unprecedented
+              payload capacity.
+            </p>
+            <!--CARDS-->
+            <div class="grid grid-cols-2 gap-5 mt-5">
+              <div
+                class="border bg-text-secondary/10 border-transparent rounded-2xl w- p-3"
+              >
+                <p>PAYLOAD TO LEO</p>
+                <h4 class="text-starlight">100-150 t</h4>
+              </div>
+              <div
+                class="border bg-text-secondary/10 border-transparent rounded-2xl w- p-3"
+              >
+                <p>HEIGHT</p>
+                <h4 class="text-starlight">121 m</h4>
+              </div>
+              <div
+                class="border bg-text-secondary/10 border-transparent rounded-2xl w- p-3"
+              >
+                <p>THRUST</p>
+                <h4 class="text-starlight">7,590 t</h4>
+              </div>
+              <div
+                class="border bg-text-secondary/10 border-transparent rounded-2xl w- p-3"
+              >
+                <p>STAGES</p>
+                <h4 class="text-starlight">2 (Reusable)</h4>
+              </div>
+            </div>
+            <button
+              href=""
+              class="w-full bg-starlight rounded-3xl p-3 font-bold mt-5 md:w-fit"
+            >
+              View Specifications
+            </button>
+            <!--end of cards-->
           </div>
         </div>
       </div>
@@ -213,5 +272,7 @@
         </div>
       </div>
     </footer>
+
+    <script src="../js/toggle-menu.js"></script>
   </body>
 </html>

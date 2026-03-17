@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Cosmos</title>
+    <link rel="stylesheet" href="../dist/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="py-7 shadow-md bg-black">
+      <div class="">
+        <!-- wrapper -->
+        <div class="flex justify-between items-center">
+          <!-- logo -->
+          <div class="flex items-center gap-2">
+            <div
+              class="flex items-center justify-center w-10 h-10 rounded-full bg-linear-to-br from-starlight via-nebula-purple to-cosmic-blue shadow-lg"
+            >
+              <span class="text-xl">🚀</span>
+            </div>
+            <span class="text-2xl font-bold uppercase text-white">COSMOS</span>
+          </div>
+          <!-- nav -->
+          <nav class="headerNav">
+            <ul class="text-white">
+              <li><a href="home.html">Home</a></li>
+              <li><a href="mission.html">Mission</a></li>
+              <li><a href="spacecraft.html">Spacecraft</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+          <!-- toggle menu -->
+          <div class="toggleMenu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <!-- transparent -->
+          <div class="transparent"></div>
+        </div>
+      </div>
+    </header>
+
+    <section class="py-10 absolute  md:h-180 bg-nebula-purple stars-bg  md:block">
+      <div class="container lg:max-w-6xl md:w-250">
+        <div class="text-center">
+          <h1 class="text-white">Get in Touch</h1>
+          <p class="text-text-secondary">
+            Connect with our team for mission updates, educational resources, or
+            partnership opportunities.
+          </p>
+        </div>
+        <div
+          class="wrapper grid grid-cols-1 md:grid-cols-[1.5fr_1fr] py-10 gap-5"
+        >
+          <div class="left gap-5">
+            <div class="left text-center md:text-left">
+              <h3 class="text-white">Let's Explore Together</h3>
+              <p class="text-text-secondary">
+                Whether you're a student, educator, or space enthusiast, we'd
+                love to hear from you.
+              </p>
+            </div>
+            <div class="flex flex-col gap-5 mt-7">
+              <div
+                class="flex flex-col items-center text-center gap-5 md:flex-row md:text-left"
+              >
+                <div class="left">
+                  <h3
+                    class="border border-transparent bg-starlight/10 rounded-2xl p-3"
+                  >
+                    📍
+                  </h3>
+                </div>
+                <div class="right">
+                  <p class="text-white font-bold">Mission Control</p>
+                  <p class="text-text-secondary">Johnson Space Center</p>
+                  <p class="text-text-secondary">Houston, Texas 77058</p>
+                </div>
+              </div>
+              <div
+                class="flex flex-col items-center text-center gap-5 md:flex-row md:text-left"
+              >
+                <div class="left">
+                  <h3
+                    class="border border-transparent bg-starlight/10 rounded-2xl p-3"
+                  >
+                    📧
+                  </h3>
+                </div>
+                <div class="right">
+                  <p class="font-bold text-white">Email</p>
+                  <p class="text-text-secondary">missions@cosmos.space</p>
+                </div>
+              </div>
+              <div
+                class="flex flex-col items-center text-center gap-5 md:flex-row md:text-left"
+              >
+                <div class="left">
+                  <h3
+                    class="border border-transparent bg-starlight/10 rounded-2xl p-3"
+                  >
+                    📱
+                  </h3>
+                </div>
+                <div class="right">
+                  <p class="font-bold text-white">Social</p>
+                  <p class="text-text-secondary">
+                    @CosmosSpace on all platform
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="py-7 border rounded-2xl p-4 border-transparent bg-cosmic-blue z-1"
+          >
+            <form class="contact-form" action="#" method="post" novalidate>
+              <div class="form-group">
+                <label class="text-text-secondary">Full Name</label>
+                <input
+                  type="text"
+                  name="name"
+                  placeholder="John Astronaut"
+                  class="input bg-transparent text-text-secondary border-white/10"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label class="text-text-secondary">Email Adress </label>
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="John@example.com"
+                  class="input bg-transparent text-text-secondary border-white/10"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label class="text-text-secondary">Subject </label>
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="Mission Inquiry"
+                  class="input bg-transparent text-text-secondary border-white/10"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label class="text-text-secondary">Message </label>
+                <textarea
+                  name="message"
+                  placeholder="Tell us about your space interests..."
+                  class="textarea h-40 bg-transparent text-text-secondary border-white/10"
+                  required
+                ></textarea>
+              </div>
+            </form>
+            <button
+              type="submit"
+              class="submit border w-full rounded-2xl h-15 bg-starlight"
+            >
+              <p class="text-white font-bold">Send Message</p>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="hidden md:block relative h-50 bg-deep-space"></div>
+
+    <footer class="py-7 bg-deep-space border-white/10 border-t">
+      <div class="container max-w-7xl">
+        <div class="gap-20 text-center lg:flex justify-between">
+          <h1 class="py-3 text-white font-bold">🚀 COSMOS</h1>
+
+          <ul
+            class="flex flex-wrap justify-center gap-8 text-gray-400 md:items-center"
+          >
+            <li>Home</li>
+            <li>Missions</li>
+            <li>Spacecraft</li>
+            <li>Gallery</li>
+          </ul>
+
+          <ul class="py-3 flex flex-wrap justify-center gap-8 items-center">
+            <li class="w-7 h-7 rounded-full bg-white/10">
+              <i class="fa-brands fa-x-twitter"></i>
+            </li>
+            <li class="w-7 h-7 rounded-full bg-white/10">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </li>
+            <li class="w-7 h-7 rounded-full bg-white/10">
+              <i class="fa-regular fa-camera"></i>
+            </li>
+            <li class="w-7 h-7 rounded-full bg-white/10">
+              <i class="fa-solid fa-square-caret-right"></i>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="container border-t border-white/10 w-100 lg:container">
+        <div class="text-center mx-auto">
+          <p class="pt-7 text-sm text-text-secondary">
+            © 2026 Cosmos Space Exploration. All rights reserved.
+          </p>
+          <p class="text-sm text-text-secondary">Designed by Vince</p>
+        </div>
+      </div>
+    </footer>
+    <script src="../js/toggle-menu.js"></script>
+  </body>
+</html>

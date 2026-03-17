@@ -12,14 +12,17 @@
   </head>
   <body>
     <header class="py-7 shadow-md bg-black">
-      <div class="container">
+      <div class="">
         <!-- wrapper -->
         <div class="flex justify-between items-center">
           <!-- logo -->
-          <div class="flex space-between items-center gap-2">
-            <a href="home.html"
-              ><img class="size-fit" src="../IMG/LOGO.png" alt="logo" />
-            </a>
+          <div class="flex items-center gap-2">
+            <div
+              class="flex items-center justify-center w-10 h-10 rounded-full bg-linear-to-br from-starlight via-nebula-purple to-cosmic-blue shadow-lg"
+            >
+              <span class="text-xl">🚀</span>
+            </div>
+            <span class="text-2xl font-bold uppercase text-white">COSMOS</span>
           </div>
           <!-- nav -->
           <nav class="headerNav">
@@ -28,7 +31,7 @@
               <li><a href="mission.html">Mission</a></li>
               <li><a href="spacecraft.html">Spacecraft</a></li>
               <li><a href="gallery.html">Gallery</a></li>
-              <li><a href="contact">Contact</a></li>
+              <li><a href="contact.html">Contact</a></li>
             </ul>
           </nav>
           <!-- toggle menu -->
@@ -44,12 +47,12 @@
       </div>
     </header>
 
-    <section class="relative bg-cosmic-blue stars-bg h-1/2">
-      <div class="absolute inset-0 -z-10">
+    <section class="absolute md:h-220 bg-cosmic-blue stars-bg h-1/2">
+      <!-- <div class="absolute inset-0 -z-10">
         <div class="h-1/2 bg-cosmic-blue"></div>
         <div class="h-1/2 bg-deep-space"></div>
-      </div>
-      <div class="container">
+      </div> -->
+      <div class="container lg:max-w-6xl">
         <div class="py-7 text-text-white text-center">
           <h1>Active Missions</h1>
           <p class="container text-text-secondary max-w-2xl">
@@ -59,7 +62,7 @@
         </div>
         <div class="py-7 grid grid-cols-1 md:grid-cols-3 gap-6">
           <a href="single-page-mission.html">
-            <div class="relative rounded-2xl bg-nebula-purple border-2 z-1">
+            <div class="relative rounded-2xl  bg-nebula-purple border-transparent z-1">
               <img
                 class="rounded-t-2xl w-full h-70 object-cover"
                 src="../img/photo-1614728894747-a83421e2b9c9.jpg"
@@ -71,7 +74,7 @@
               >
               <div class="p-6">
                 <small class="text-starlight"> 📅Launched: July 2020</small>
-                <h4 class="text-white">Perseverance Rover</h4>
+                <h5 class="text-white">Perseverance Rover</h5>
 
                 <p class="text-text-secondary py-3">
                   Exploring Mars' Jezero Crater to seek signs of ancient life
@@ -86,7 +89,8 @@
               </div>
             </div>
           </a>
-          <div class="relative rounded-2xl bg-nebula-purple border-2 z-1">
+           <a href="single-page-mission.html">
+          <div class="relative rounded-2xl bg-nebula-purple border-transparent z-1">
             <img
               class="rounded-t-2xl w-full h-70 object-cover"
               src="../img/photo-1446776811953-b23d57bd21aa.jpg"
@@ -98,7 +102,7 @@
             >
             <div class="p-6">
               <small class="text-starlight"> 📅Continuous Operation</small>
-              <h4 class="text-white">International Space Station</h4>
+              <h5 class="text-white">International Space Station</h5>
 
               <p class="text-text-secondary py-3">
                 Humanity's permanent laboratory in low Earth orbit, hosting
@@ -112,7 +116,8 @@
               </div>
             </div>
           </div>
-          <div class="relative rounded-2xl bg-nebula-purple border-2 z-1">
+          </a>
+          <div class="relative rounded-2xl bg-nebula-purple border-transparent   z-1">
             <img
               class="rounded-t-2xl w-full h-70 object-cover"
               src="../img/photo-1462331940025-496dfbfc7564.jpg"
@@ -124,7 +129,7 @@
             >
             <div class="p-6">
               <small class="text-starlight"> 📅Launched: Dec 2021</small>
-              <h4 class="text-white">James Webb Telescope</h4>
+              <h5 class="text-white">James Webb Telescope</h5>
 
               <p class="text-text-secondary py-3">
                 Observing the universe in infrared to see the first galaxies
@@ -138,7 +143,7 @@
               </div>
             </div>
           </div>
-          <div class="relative rounded-2xl bg-nebula-purple border-2 z-1">
+          <div class="relative rounded-2xl bg-nebula-purple border-transparent   z-1">
             <img
               class="rounded-t-2xl w-full h-70 object-cover"
               src="../img/photo-1517976487492-5750f3195933.jpg"
@@ -150,7 +155,7 @@
             >
             <div class="p-6">
               <small class="text-starlight"> 📅Launched: Nov 2024</small>
-              <h4 class="text-white">Artemis II</h4>
+              <h5 class="text-white">Artemis II</h5>
 
               <p class="text-text-secondary py-3">
                 First crewed mission to orbit the Moon since Apollo 17, paving
@@ -168,7 +173,7 @@
               </div>
             </div>
           </div>
-          <div class="relative rounded-2xl bg-nebula-purple border-2 z-1">
+          <div class="relative rounded-2xl bg-nebula-purple border-transparent   z-1">
             <img
               class="rounded-t-2xl w-full h-70 object-cover"
               src="../img/photo-1451187580459-43490279c0fa.jpg"
@@ -180,7 +185,7 @@
             >
             <div class="p-6">
               <small class="text-starlight"> 📅Launched: Oct 2024</small>
-              <h4 class="text-white">Europa Clipper</h4>
+              <h5 class="text-white">Europa Clipper</h5>
 
               <p class="text-text-secondary py-3">
                 Investigating Jupiter's moon Europa to determine if its
@@ -194,7 +199,7 @@
               </div>
             </div>
           </div>
-          <div class="relative rounded-2xl bg-nebula-purple border-2 z-1">
+          <div class="relative rounded-2xl bg-nebula-purple border-transparent   z-1">
             <img
               class="rounded-t-2xl w-full h-70 object-cover"
               src="../img/photo-1444703686981-a3abbc4d4fe3.jpg"
@@ -206,7 +211,7 @@
             >
             <div class="p-6">
               <small class="text-starlight">📅Launched: 2027</small>
-              <h4 class="text-white">Dragonfly</h4>
+              <h5 class="text-white">Dragonfly</h5>
 
               <p class="text-text-secondary py-3">
                 Robotic rotorcraft lander exploring Saturn's moon Titan,
@@ -222,8 +227,9 @@
           </div>
         </div>
       </div>
-      <div class="relative h-1/2 bg-deep-space"></div>
+      
     </section>
+    <div class="hidden md:block relative h-120 bg-deep-space"></div>
 
     <footer class="py-7 bg-deep-space border-white/10 border-t">
       <div class="container max-w-7xl">
@@ -264,5 +270,6 @@
         </div>
       </div>
     </footer>
+    <script src="../js/toggle-menu.js"></script>
   </body>
 </html>

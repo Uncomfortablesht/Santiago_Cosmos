@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Cosmos</title>
+    <link rel="stylesheet" href="../dist/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="py-7 shadow-md bg-black">
+      <div class="">
+        <!-- wrapper -->
+        <div class="flex justify-between items-center">
+          <!-- logo -->
+          <div class="flex items-center gap-2">
+            <div
+              class="flex items-center justify-center w-10 h-10 rounded-full bg-linear-to-br from-starlight via-nebula-purple to-cosmic-blue shadow-lg"
+            >
+              <span class="text-xl">🚀</span>
+            </div>
+            <span class="text-2xl font-bold uppercase text-white">COSMOS</span>
+          </div>
+          <!-- nav -->
+          <nav class="headerNav">
+            <ul class="text-white">
+              <li><a href="home.html">Home</a></li>
+              <li><a href="mission.html">Mission</a></li>
+              <li><a href="spacecraft.html">Spacecraft</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+          <!-- toggle menu -->
+          <div class="toggleMenu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <!-- transparent -->
+          <div class="transparent"></div>
+        </div>
+      </div>
+    </header>
+
+    <section class="bg-cosmic-blue stars-bg py-10">
+      <div class="container lg:max-w-6xl">
+        <div class=" py-10 text-center">
+          <h1 class="text-white">Cosmic Gallery</h1>
+          <p class="text-text-secondary">
+            Breathtaking images from across the universe captured by our
+            missions and observatories.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div>
+            <img class="rounded-2xl h-70 md:h-full object-cover" src="../img/g3.jpg" alt="3" />
+          </div>
+          <div class=" ">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <img
+                class="rounded-2xl h-70 w-full object-cover z-1"
+                src="../img/g2.jpg"
+                alt="2"
+              />
+              <img
+                class="rounded-2xl h-70 w-full object-cover z-1"
+                src="../img/g1.jpg"
+                alt="1"
+              />
+            </div>
+            <div class="gap-5">
+              <img
+                class="rounded-2xl h-70 w-full mt-5 hidden md:block object-cover"
+                src="../img/g3.jpg"
+                alt=""
+              />
+            </div>
+          </div>
+          <div class="grid grid-cols-1  md:grid-cols-2 gap-5">
+            <img class="rounded-2xl w-full h-70 md:h-140 object-cover" src="../img/g4.jpg" alt="" />
+            <img class="rounded-2xl w-full  h-70 md:h-70 object-cover" src="../img/g5.jpg" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="py-7 bg-deep-space border-white/10 border-t">
+      <div class="container max-w-7xl">
+        <div class="gap-20 text-center lg:flex justify-between">
+          <h1 class="py-3 text-white font-bold">🚀 COSMOS</h1>
+
+          <ul
+            class="flex flex-wrap justify-center gap-8 text-gray-400 md:items-center"
+          >
+            <li>Home</li>
+            <li>Missions</li>
+            <li>Spacecraft</li>
+            <li>Gallery</li>
+          </ul>
+
+          <ul class="py-3 flex flex-wrap justify-center gap-8 items-center">
+            <li class="w-7 h-7 rounded-full bg-white/10">
+              <i class="fa-brands fa-x-twitter"></i>
+            </li>
+            <li class="w-7 h-7 rounded-full bg-white/10">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </li>
+            <li class="w-7 h-7 rounded-full bg-white/10">
+              <i class="fa-regular fa-camera"></i>
+            </li>
+            <li class="w-7 h-7 rounded-full bg-white/10">
+              <i class="fa-solid fa-square-caret-right"></i>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="container border-t border-white/10 w-100 lg:container">
+        <div class="text-center mx-auto">
+          <p class="pt-7 text-sm text-text-secondary">
+            © 2026 Cosmos Space Exploration. All rights reserved.
+          </p>
+          <p class="text-sm text-text-secondary">Designed by Vince</p>
+        </div>
+      </div>
+    </footer>
+    <script src="../js/toggle-menu.js"></script>
+  </body>
+</html>
